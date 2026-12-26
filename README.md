@@ -1,7 +1,7 @@
 # Darwin: 自进化 Skill 编排系统
 
 ![Version](https://img.shields.io/badge/version-2.0.0-blue.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 ![Platform](https://img.shields.io/badge/platform-Claude%20Code-purple.svg)
 
 一个基于 Claude Code skill 热重载机制的**自进化 AI Agent 框架**，通过元编程实现 skill 的自动生成、扩展和图结构编排。
