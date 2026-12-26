@@ -394,4 +394,4 @@ A: React、Vue、Svelte。初始化时指定：`初始化一个 Vue 项目`
 
 ## License
 
-MIT
+[MITNC-1.1](LICENSE)
